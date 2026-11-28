@@ -116,6 +116,56 @@ Siege bleiben gespeichert
 
 Bestanden
 
+14
+
+Spielerwechsel bei 2 Spielern
+
+Spieler wechseln abwechselnd
+
+Bestanden
+
+15
+
+Spielerwechsel bei 3 Spielern
+
+Nach Spieler 3 beginnt Spieler 1
+
+Bestanden
+
+16
+
+Spielerwechsel bei 4 Spielern
+
+Nach Spieler 4 beginnt Spieler 1
+
+Bestanden
+
+17
+
+Highscore nach einem Sieg erhöhen
+
+Der Sieg wird genau einmal gezählt
+
+Bestanden
+
+18
+
+Gleiche Anzahl an Siegen
+
+Reihenfolge bleibt stabil und nachvollziehbar
+
+Bestanden
+
+19
+
+Ungültige Spielfeldgröße in Speicherdatei
+
+Fehlermeldung, Spielstand wird nicht geladen
+
+Bestanden
+
+
+
 Testergebnis
 Die aufgeführten Tests wurden erfolgreich durchgeführt.
 
