@@ -70,17 +70,12 @@ Die Dokumentation bei Bedarf aktualisiert wurde.
 
 Meilensteine
 
-Oktober: Projektidee und Planung
-
-November: Programmierung der Spiellogik, Spieler und Spielfeld
-
-Ende November: Speichern, Laden, Highscore und GitHub
-
-Dezember: Tests, Fehlerbehebung und Dokumentation
-
-Januar: Vorbereitung der Präsentation und des Handouts
-
-Februar: Projektabschluss und Präsentation
+29.10.2026: Projektstart
+26.11.2026: 2-Spieler-Versionen
+17.12.2026: Regeln und Tests
+28.01.2027: Alle Must-have-Funktionen
+11.02.2027: Generalprobe
+18.02.2027: Abschlusspräsentation
 
 Review und Retrospektive
 
@@ -95,4 +90,17 @@ Die schrittweise Entwicklung hat geholfen, den Code besser zu strukturieren und 
 Ergebnis
 
 Das Projekt enthält ein spielbares Vier-Gewinnt-Spiel für zwei bis vier Spieler mit Speichern, Laden und Highscore-System.
+
+
+Sprint 1: Projektstruktur und Hauptmenü erstellen.
+Sprint 2: Spieler und Spielfeld programmieren.
+Sprint 3: Gewinnbedingungen und Unentschieden erkennen.
+Sprint 4: Speichern, Laden und Highscore entwickeln.
+Sprint 5: Funktionen testen und Fehler beheben.
+Sprint 6: Dokumentation, Handout und Präsentation vorbereiten.
+
+Sprints-Ablauf
+Die Sprints finden regelmäßeig donnerstags statt.
+Am Anfang das Sprints werden die Ergebnisse überprüft(Sprint  Review). Anschlißens wird besprochen, was gut gelaufen ist  und was verbessert werden kann (Retrospektive).
+
 
