@@ -15,33 +15,33 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="VierGewinnt.cpp">
+    <ClCompile Include="src\Board.cpp">
       <Filter>Quelldateien</Filter>
     </ClCompile>
-    <ClCompile Include="Player.cpp">
+    <ClCompile Include="src\Game.cpp">
       <Filter>Quelldateien</Filter>
     </ClCompile>
-    <ClCompile Include="Board.cpp">
+    <ClCompile Include="src\Highscore.cpp">
       <Filter>Quelldateien</Filter>
     </ClCompile>
-    <ClCompile Include="Game.cpp">
+    <ClCompile Include="src\Player.cpp">
       <Filter>Quelldateien</Filter>
     </ClCompile>
-    <ClCompile Include="Highscore.cpp">
+    <ClCompile Include="src\VierGewinnt.cpp">
       <Filter>Quelldateien</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="Player.h">
+    <ClInclude Include="include\Board.h">
       <Filter>Headerdateien</Filter>
     </ClInclude>
-    <ClInclude Include="Board.h">
+    <ClInclude Include="include\Game.h">
       <Filter>Headerdateien</Filter>
     </ClInclude>
-    <ClInclude Include="Game.h">
+    <ClInclude Include="include\Highscore.h">
       <Filter>Headerdateien</Filter>
     </ClInclude>
-    <ClInclude Include="Highscore.h">
+    <ClInclude Include="include\Player.h">
       <Filter>Headerdateien</Filter>
     </ClInclude>
   </ItemGroup>
