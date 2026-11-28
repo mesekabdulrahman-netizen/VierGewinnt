@@ -1,0 +1,50 @@
+# Dokumentation der KI-Nutzung
+
+## Verwendete KI
+ChatGPT wurde während der Entwicklung des Projekts als Unterstützung verwendet.
+
+## Beispiele für verwendete Prompts
+
+### 1. C++-Fehler verstehen
+Prompt:
+„Erkläre mir diesen Compilerfehler und zeige mir, wie ich ihn Schritt für Schritt beheben kann.“
+
+Ergebnis:
+Ich konnte Fehler besser verstehen und selbst korrigieren.
+
+### 2. Code überprüfen
+Prompt:
+„Überprüfe meinen C++-Code und suche nach doppelten Funktionen oder möglichen Fehlern.“
+
+Ergebnis:
+Der Code wurde überprüft und die Struktur verbessert.
+
+### 3. Speichern und Laden
+Prompt:
+„Hilf mir, die Speicher- und Ladefunktion meines Vier-Gewinnt-Spiels zu überprüfen.“
+
+Ergebnis:
+Die Funktionen wurden getestet und Fehler beim Laden wurden korrigiert.
+
+### 4. Spiel testen
+Prompt:
+„Welche Testfälle sollte ich für ein Vier-Gewinnt-Spiel mit zwei bis vier Spielern durchführen?“
+
+Ergebnis:
+Ich habe verschiedene Fälle getestet, zum Beispiel horizontale, vertikale und diagonale Gewinne, Unentschieden und ungültige Eingaben.
+
+### 5. GitHub
+Prompt:
+„Erkläre mir Schritt für Schritt, wie ich mein C++-Projekt mit GitHub Desktop hochlade und eine .gitignore-Datei erstelle.“
+
+Ergebnis:
+Ich konnte mein Projekt auf GitHub veröffentlichen und die Dateien organisieren.
+
+## Eigene Verantwortung und Reflexion
+
+Die KI wurde als Unterstützung zum Lernen, Debuggen und Testen verwendet.
+
+Ich habe die Vorschläge überprüft, in mein Projekt eingebaut und anschließend selbst getestet.
+
+Die Verantwortung für den fertigen Code und das Verständnis des Projekts liegt bei mir.
+
