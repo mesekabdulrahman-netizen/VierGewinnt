@@ -29,3 +29,30 @@ Wer zuerst vier gleiche Symbole in eine Reihe bringt, gewinnt.
 
 ## Autor
 Mese Abdulrahman- ITA
+
+## Bedienung
+1. Das Programm starten.
+2. Im Hauptmeneu eine Funktion auswaehlen.
+3. Ein neues Spiel starten.
+4. Die Anzahl der Spieler auswaehlen (2 bis 4).
+5. Die Spielernamen eingeben.
+6. Abwechselnd Spielsteine in die Spalten setzen.
+7. Vier gleiche Symbole in eine Reihe bringen, um zu gewinnen.
+
+## Spielfeldgroessen
+- 2 Spieler: 7 Spalten × 6 Reihen
+- 3 Spieler: 9 Spalten × 8 Reihen
+- 4 Spieler: 11 Spalten × 10 Reihen
+
+## Klassenuebersicht
+- **Player:** Verwaltet Namen und Symbole der Spieler.
+- **Board:** Erstellt und verwaltet das Spielfeld.
+- **Game:** Steuert den Spielablauf und die Spielregeln.
+- **Highscore:** Speichert und sortiert die Siege.
+
+## Speicherung
+Der Spielstand wird in einer Textdatei gespeichert und kann spaeter geladen werden.
+Die Highscores werden ebenfalls dauerhaft gespeichert.
+
+## Bekannte Einschraenkungen
+Das Spiel ist ein Konsolenprogramm und benoetigt eine C++-Entwicklungsumgebung.s
