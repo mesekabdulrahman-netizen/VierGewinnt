@@ -1,0 +1,23 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build files
+Debug/
+Release/
+x64/
+x86/
+
+# Temporary files
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.log
+
+# Game save files
+spielstand.txt
+highscore.txt
