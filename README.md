@@ -55,4 +55,18 @@ Der Spielstand wird in einer Textdatei gespeichert und kann spaeter geladen werd
 Die Highscores werden ebenfalls dauerhaft gespeichert.
 
 ## Bekannte Einschraenkungen
-Das Spiel ist ein Konsolenprogramm und benoetigt eine C++-Entwicklungsumgebung.s
+Das Spiel ist ein Konsolenprogramm und benoetigt eine C++-Entwicklungsumgebung.
+
+##Projektstruktur
+src/ – Enthält die C++-Quelldateien (.cpp).
+include/ – Enthält die Header-Dateien (.h).
+data/ – Enthält Beispieldateien für Spielstände.
+docs/ – Enthält die Projektdokumentation und KI-Prompts.
+tests/ – Enthält das Testprotokoll.
+
+##Tests
+Das Spiel wurde mit verschiedenen Testfällen überprüft. Dabei wurden unter anderem die Spieleranzahl, die Spielfeldgrößen, die Spielregeln, das Speichern und Laden sowie die Highscore-Funktion getestet.
+
+Die Testergebnisse sind im Ordner tests/ dokumentiert.
+
+
