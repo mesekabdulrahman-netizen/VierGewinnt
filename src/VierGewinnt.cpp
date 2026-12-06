@@ -10,11 +10,15 @@ using std::endl;
 using std::string;
 using  std::vector;
 
+
 int main()
 {
+
 	vector<string> namen = { "Spieler 1", "Spieler 2" };
 
 	int auswahl;
+	Game* game = nullptr;
+
 	do
 	{
 		cout << "============================" << endl;
@@ -24,8 +28,9 @@ int main()
 		cout << "1. Neues Spiel starten" << endl;
 		cout << "2. Spielregeln anzeigen" << endl;
 		cout << "3. Spielstand laden" << endl;
-		cout << "4. Highscore anzeigen" << endl;
-		cout << "5. Spiel beenden" << endl;
+		cout << "4. Spiel speichern" << endl;
+		cout << "5. Highscore " << endl;
+		cout << "6. Spiel beenden" << endl;
 
 
 		cout << endl;
@@ -81,9 +86,9 @@ int main()
 					spielerNamen.push_back(name);
 				}
 
-				Game game(playerCount, spielerNamen);
-				
-				game.start();
+				delete game;
+				game = new Game(playerCount, spielerNamen);
+				game->start();
 			}
 			else
 			{
@@ -105,13 +110,15 @@ int main()
 			"Spieler 1",
 			"Spieler 2"
 			};
-			Game game(2, namen);
+			delete game;
 
-			if (game.loadGame("spielstand.txt"))
+			game = new Game(2, namen);
+
+			if (game->loadGame("spielstand.txt"))
 			{
 				std::cout << "Spielstand wurde geladen.\n";
-				std::cout << "Spieler vor Start:" << game.getCurrentPlayer() << std::endl;
-				game.start();
+				std::cout << "Spieler vor Start:" << game->getCurrentPlayer() << std::endl;
+				game->start();
 			}
 			else
 			{
@@ -122,11 +129,30 @@ int main()
 		}
 		case 4:
 		{
+			if (game != nullptr)
+			{
+				if (game->saveGame("spielstand.txt"))
+				{
+					cout << "Spielstand wurde gespeichert." << endl;
+				}
+				else
+				{
+					cout << "Fehler beim Speichern!" << endl;
+				}
+			}
+			else
+			{
+				cout << "Kein Spiel zum Speichern vorhanden!" << endl;
+			}
+			break;
+		}
+		case 5:
+		{
 			Highscore highscore;
 			highscore.display();
 			break;
 		}
-		case 5:
+		case 6:
 			cout << "Spiel wird beendet." << endl;
 			break;
 
@@ -134,7 +160,7 @@ int main()
 			cout << "Ungueltige Auswahl!" << endl;
 		}
 		cout << endl;
-	} while (auswahl != 5);
+	} while (auswahl != 6);
 
 	return 0;
 }

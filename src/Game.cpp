@@ -133,8 +133,9 @@ bool Game::loadGame(const std::string& filename)
 
 	int formatVersion;
 	int playerCount;
+	int loadedCurrentPlayer;
 
-	if (!(file >> formatVersion >> playerCount >> currentPlayer))
+	if (!(file >> formatVersion >> playerCount >> loadedCurrentPlayer))
 	{
 		return false;
 	}
@@ -152,7 +153,9 @@ bool Game::loadGame(const std::string& filename)
 
 	file.ignore();
 
-	players.clear();
+	std::vector<Player> loadedPlayers;
+
+	const char expectSymbols[] = { 'X', 'O','A','B' };
 
 	for (int i = 0; i < playerCount; i++)
 	{
@@ -163,23 +166,25 @@ bool Game::loadGame(const std::string& filename)
 		file >> symbol;
 		file.ignore();
 
-		if (!file)
+		if (!file  || name.empty() || symbol != expectSymbols[i])
 		{
 			return false;
 		}
 
-		players.emplace_back(name, symbol);
+		loadedPlayers.emplace_back(name, symbol);
 	}
-	if (currentPlayer < 0 || currentPlayer >= playerCount)
+	if (loadedCurrentPlayer < 0 || loadedCurrentPlayer >= playerCount)
 	{
 		return false;
 	}
 	// Spielfeld laden
-	if (!board.load(file))
+	if (!board.load(file, playerCount))
 	{
 		std::cout << "Fehler: Die gespeicherte Spielfeld-Datei ist ungueltig!\n";
 		return false;
 	}
+	players = loadedPlayers;
+	currentPlayer = loadedCurrentPlayer;
 
 	file.close();
 	return true;

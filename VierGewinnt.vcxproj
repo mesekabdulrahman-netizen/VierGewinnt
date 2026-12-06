@@ -133,6 +133,7 @@
     <ClCompile Include="src\Highscore.cpp" />
     <ClCompile Include="src\Player.cpp" />
     <ClCompile Include="src\VierGewinnt.cpp" />
+    <ClCompile Include="Test.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="include\Board.h" />

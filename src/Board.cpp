@@ -126,7 +126,7 @@ void Board::save(std::ofstream& file) const
 	}
 }
 // Lädt das gespeicherte Spielfeld aus einer Datei
-bool Board::load(std::ifstream& file)
+bool Board::load(std::ifstream& file, int playerCount)
 {
 	int newRows;
 	int newColumns;
@@ -138,9 +138,14 @@ bool Board::load(std::ifstream& file)
 	}
 
 	// Prüft, ob die Spielfeldgröße gültig ist
-	if (!((newRows == 6 && newColumns == 7) ||
-		(newRows == 8 && newColumns == 9) ||
-		(newRows == 10 && newColumns == 11)))
+	if (playerCount < 2 || playerCount > 4)
+	{
+		return false;
+	}
+	int expectedRows = 6 + (playerCount - 2) * 2;
+	int expectedColumns = 7 + (playerCount - 2) * 2;
+
+	if (newRows != expectedRows || newColumns != expectedColumns)
 	{
 		return false;
 	}
