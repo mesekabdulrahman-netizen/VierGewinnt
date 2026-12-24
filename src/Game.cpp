@@ -31,7 +31,7 @@ void Game::start()
 
 		int column;
 
-		std::cout << "Bitte Spalte waehlen: ";
+		std::cout << "Bitte Spalte waehlen (0=Menue) : ";
 
 		if (!(std::cin >> column))
 		{

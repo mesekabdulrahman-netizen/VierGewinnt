@@ -1,0 +1,15 @@
+.vs/
+x64/
+x86/
+Debug/
+Release/
+*.user
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.log
+spielstand.txt
+highscore.txt
+/test*.txt
+/*_load.txt
