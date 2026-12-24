@@ -1,3 +1,28 @@
+ï»¿/*
+ * AUFGABENBESCHREIBUNG: Vier gewinnt (Programmiertechnik 2026/2027)
+ *
+ * Ziel:
+ * - spielbares Konsolenprogramm in C++
+ * - objektorientierter Aufbau
+ *
+ * Spieler und Spielfeld:
+ * - 2 bis 4 Spieler mit eigenem Namen und Symbol
+ * - 2 Spieler: 7 Spalten x 6 Reihen
+ * - je weiterem Spieler: +2 Spalten und +2 Reihen
+ *
+ * Spielregeln:
+ * - Gewinn bei vier Steinen in einer Reihe (horizontal, vertikal, diagonal)
+ * - Erkennung von Unentschieden und ungueltigen Eingaben
+ *
+ * Funktionen:
+ * - Hauptmenue
+ * - Spielstand speichern und laden
+ * - Highscore, absteigend nach Siegen sortiert
+ * - Fehlerbehandlung ohne Programmabsturz
+ *
+ * Abgabe:
+ * - GitHub, KI-Prompts, Handout, Praesentation
+ */
 #include <iostream>
 #include <fstream>
 #include <sstream>
@@ -14,6 +39,7 @@ using  std::vector;
 
 void runBoardTests();
 
+// Hauptfunktion: zeigt das Hauptmenue und fuehrt die Auswahl aus
 int main()
 {
 
@@ -80,13 +106,13 @@ int main()
 					cout << "Name von Spieler " << i << ": ";
 					getline(cin, name);
 
-					//Prüft, ob der Name leer ist
+					//PrÃ¼ft, ob der Name leer ist
 					while (name.empty())
 					{
 						cout << "Der Name darf nicht leer sein. Bitte erneut eingeben: ";
 						getline(cin, name);
 					}
-					//Fügt den Namen zur Spielerliste hinzu
+					//FÃ¼gt den Namen zur Spielerliste hinzu
 					spielerNamen.push_back(name);
 				}
 

@@ -1,8 +1,8 @@
-#include "Game.h"
+﻿#include "Game.h"
 #include "Highscore.h"
 #include <iostream>
 
-// Constructor
+// Konstruktor: erstellt die Spieler mit den Symbolen X, O, A, B
 Game::Game(int playerCount, const std::vector<std::string>& names)
 	: board(playerCount)
 {
@@ -15,7 +15,7 @@ Game::Game(int playerCount, const std::vector<std::string>& names)
 		players.push_back(Player(names[i], symbols[i]));
 	}
 }
-// Startet das Spiel
+// Spielschleife: Eingabe, Zug, Gewinnpruefung, Spielerwechsel, Speichern
 void Game::start()
 {
 	bool gameOver = false;
@@ -100,7 +100,7 @@ void Game::start()
 		}
 	}
 }
-// Speichert den aktuellen Spielstand in einer Datei.
+// Speichert Version, Spieler, aktuellen Spieler und Spielfeld
 bool Game::saveGame(const std::string& filename) const
 {
 	std::ofstream file(filename);
@@ -128,7 +128,7 @@ bool Game::saveGame(const std::string& filename) const
 	return true;
 }
 
-// Laedt einen gespeicherten Spielstand aus einer Datei.
+// Laedt einen Spielstand und prueft alle Werte
 bool Game::loadGame(const std::string& filename)
 {
 	std::ifstream file(filename);
@@ -196,7 +196,7 @@ bool Game::loadGame(const std::string& filename)
 	file.close();
 	return true;
 }
-// Gibt den aktuellen Spieler zurueck.
+// Gibt den Index des aktuellen Spielers zurueck
 int Game::getCurrentPlayer() const
 {
 	return currentPlayer;

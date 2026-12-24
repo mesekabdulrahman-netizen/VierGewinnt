@@ -1,7 +1,7 @@
-#include "Board.h"
+ï»¿#include "Board.h"
 #include <iostream>
 
-// Constructor
+// Konstruktor: berechnet die Groesse und fuellt das Feld mit Punkten
 Board::Board(int playerCount)
 {
 	rows = 6 + (playerCount - 2) * 2;
@@ -11,7 +11,7 @@ Board::Board(int playerCount)
 		rows, std::vector<char>(columns, '.')
 	);
 }
-// Setzt einen Spielstein in eine Spalte
+// Setzt den Stein auf den untersten freien Platz der Spalte (false = nicht moeglich)
 bool Board::placeToken(int column, char symbol)
 {
 	if (column < 0 || column >= columns)
@@ -29,7 +29,7 @@ bool Board::placeToken(int column, char symbol)
 	}
 	return false;
 }
-// Zeigt das Spielfeld an
+// Gibt Spaltennummern und Spielfeld aus
 void Board::display() const
 {
 	for (int column = 1; column <= columns; column++)
@@ -47,7 +47,7 @@ void Board::display() const
 		std::cout << std::endl;
 	}
 }
-// Prüft, ob das Spielfeld voll ist
+// Voll, wenn in der obersten Reihe kein Feld mehr frei ist
 bool Board::isFull() const
 {
 	for (int column = 0; column < columns; column++)
@@ -59,7 +59,7 @@ bool Board::isFull() const
 	}
 	return true;
 }
-// Prüft, ob ein Spieler gewonnen hat
+// Prueft von jedem Stein aus vier Richtungen auf vier in einer Reihe
 bool Board::checkWin(char symbol) const
 {
 	int directions[4][2] =
@@ -110,7 +110,7 @@ bool Board::checkWin(char symbol) const
 	}
 	return false;
 }
-//Speichert den aktuellen Spielstand der Spielplatte in einer Datei 
+// Speichert Groesse und alle Zellen
 void Board::save(std::ofstream& file) const
 {
 	file << rows << " " << columns << std::endl;
@@ -125,7 +125,7 @@ void Board::save(std::ofstream& file) const
 		file << std::endl;
 	}
 }
-// Lädt das gespeicherte Spielfeld aus einer Datei
+// Laedt das Feld; prueft Groesse und Zeichen
 bool Board::load(std::ifstream& file, int playerCount)
 {
 	int newRows;
@@ -137,7 +137,7 @@ bool Board::load(std::ifstream& file, int playerCount)
 		return false;
 	}
 
-	// Prüft, ob die Spielfeldgröße gültig ist
+	// PrÃ¼ft, ob die SpielfeldgrÃ¶ÃŸe gÃ¼ltig ist
 	if (playerCount < 2 || playerCount > 4)
 	{
 		return false;
@@ -162,7 +162,7 @@ bool Board::load(std::ifstream& file, int playerCount)
 			{
 				return false;
 			}
-			// Prüft, ob das Zeichen gültig ist
+			// PrÃ¼ft, ob das Zeichen gÃ¼ltig ist
 			if (newGrid[i][j] != '.' &&
 				newGrid[i][j] != 'X' &&
 				newGrid[i][j] != 'O' &&
@@ -173,7 +173,7 @@ bool Board::load(std::ifstream& file, int playerCount)
 			}
 		}
 	}
-	// Übernimmt das neue Spielfeld
+	// Ãœbernimmt das neue Spielfeld
 	rows = newRows;
 	columns = newColumns;
 	grid = newGrid;

@@ -1,9 +1,9 @@
-#include "Highscore.h"
+ï»¿#include "Highscore.h"
 #include <iostream>
 #include <fstream>
 #include <algorithm>
 
-// Lädt die gespeicherten Highscores
+// Liest die Rangliste aus der Datei
 void Highscore::load()
 {
 	scores.clear();
@@ -28,7 +28,7 @@ void Highscore::load()
 
 	file.close();
 }
-// Speichert die Highscores
+// Schreibt die Rangliste in die Datei
 void Highscore::save() const
 {
 	std::ofstream file("highscore.txt");
@@ -40,7 +40,7 @@ void Highscore::save() const
 
 	file.close();
 }
-// Fügt einen Sieg hinzu
+// Zaehlt den Sieg, sortiert (Siege, dann Name) und speichert
 void Highscore::addWin(const std::string& playerName)
 {
 	load();
@@ -71,7 +71,7 @@ void Highscore::addWin(const std::string& playerName)
 
 	save();
 }
-// Zeigt die Rangliste
+// Gibt die Rangliste aus
 void Highscore::display()
 {
 	load();
