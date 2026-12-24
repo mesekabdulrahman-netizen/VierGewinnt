@@ -40,6 +40,29 @@ Prompt:
 Ergebnis:
 Ich konnte mein Projekt auf GitHub veröffentlichen und die Dateien organisieren.
 
+## Zusätzlich verwendete KI: Claude (24.12.2026)
+Die Prompts wurden auf Arabisch gestellt und hier sinngemäß übersetzt.
+
+### 6. Projektstand prüfen
+Prompt:
+„Prüfe mein GitHub-Projekt anhand der Aufgabenstellung. Wie viel Prozent sind fertig?“
+
+Ergebnis:
+Ein Compile-Fehler bei Board::load wurde gefunden und behoben.
+
+### 7. Speichern während des Spiels
+Prompt:
+„Erkläre mir Schritt für Schritt, was ich im Code ändern muss.“
+
+Ergebnis:
+Mit der Eingabe 0 wird das Spiel gespeichert und man kehrt zum Menü zurück. Den Code habe ich von Claude übernommen.
+
+### 8. .gitignore reparieren
+Prompt:
+Screenshots von GitHub Desktop mit 64 geänderten Dateien.
+
+Ergebnis:
+Die Datei wurde in .gitignore umbenannt und ergänzt.
 ## Eigene Verantwortung und Reflexion
 
 Die KI wurde als Unterstützung zum Lernen, Debuggen und Testen verwendet.
