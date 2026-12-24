@@ -19,5 +19,5 @@ public:
 	bool isFull() const;
 
 	void save(std::ofstream& file)const;
-	bool load(std::ifstream& file);
+	bool load(std::ifstream& file, int playerCount);
 };

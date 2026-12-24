@@ -40,7 +40,14 @@ void Game::start()
 			std::cout << "Ungueltige Eingabe!\n";
 			continue;
 		}
-
+		if (column == 0)
+		{
+			if (saveGame("spielstand.txt"))
+				std::cout << "Spielstand wurde gespeichert.\n";
+			else
+				std::cout << "Fehler beim Speichern!\n";
+			return;
+		}
 		if (!board.placeToken(
 			column - 1,
 			players[currentPlayer].getSymbol()))
