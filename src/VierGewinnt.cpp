@@ -1,4 +1,6 @@
 #include <iostream>
+#include <fstream>
+#include <sstream>
 #include "Game.h"
 #include <vector>
 #include <string>
@@ -10,6 +12,7 @@ using std::endl;
 using std::string;
 using  std::vector;
 
+void runBoardTests();
 
 int main()
 {
@@ -31,6 +34,7 @@ int main()
 		cout << "4. Spiel speichern" << endl;
 		cout << "5. Highscore " << endl;
 		cout << "6. Spiel beenden" << endl;
+		cout << "7. Tests ausfuehren" << endl;
 
 
 		cout << endl;
@@ -152,9 +156,25 @@ int main()
 			highscore.display();
 			break;
 		}
+
 		case 6:
+		{
 			cout << "Spiel wird beendet." << endl;
 			break;
+		}
+		case 7:
+		{
+			// Highscore sichern, weil die Tests die Datei aendern
+			std::ifstream alt("highscore.txt");
+			std::stringstream sicherung;
+			sicherung << alt.rdbuf();
+			alt.close();
+
+			runBoardTests();
+
+			std::ofstream("highscore.txt") << sicherung.str();
+			break;
+		}
 
 		default:
 			cout << "Ungueltige Auswahl!" << endl;
