@@ -65,7 +65,8 @@ void Highscore::addWin(const std::string& playerName)
 	std::sort(scores.begin(), scores.end(),
 		[](const Score& a, const Score& b)
 		{
-			return a.wins > b.wins;
+			if (a.wins != b.wins) return a.wins > b.wins;
+			return a.name < b.name;
 		});
 
 	save();
