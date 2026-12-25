@@ -61,6 +61,8 @@ Dabei sollten folgende Anforderungen umgesetzt werden:
 6. Die Spieler setzen abwechselnd ihre Spielsteine in die gewünschten Spalten.
 7. Wer zuerst vier gleiche Symbole in eine Reihe bringt, gewinnt.
 8. Nach dem Spiel wird das Ergebnis angezeigt und der Highscore aktualisiert.
+9. Mit der Eingabe 0 wird das Spiel gespeichert und man kehrt zum Menü zurück.
+10. Menüpunkt 7 führt die automatischen Tests aus.
 
 ## 7. Spielfeldgrößen
 
@@ -107,14 +109,14 @@ Beim Laden werden die gespeicherten Daten überprüft. Fehlerhafte oder ungülti
 
 ### Highscore
 
-Die Highscores werden dauerhaft in einer Textdatei gespeichert. Die Spieler werden nach der Anzahl ihrer Siege sortiert. Auch nach einem Neustart des Programms bleiben die Ergebnisse erhalten.
+Die Highscores werden dauerhaft in einer Textdatei gespeichert. Die Spieler werden nach der Anzahl ihrer Siege sortiert.Bei gleicher Anzahl wird alphabetisch sortiert. Auch nach einem Neustart des Programms bleiben die Ergebnisse erhalten.
 
 ## 11. Projektstruktur
 
 - **src/** – Enthält die C++-Quelldateien (.cpp).
 - **include/** – Enthält die Header-Dateien (.h).
 - **data/** – Enthält Beispieldateien für Spielstände.
-- **docs/** – Enthält die Projektdokumentation, Projektplanung und KI-Prompts.
+- **docs/** – Enthält Handout, Projektplanung und KI-Prompts.
 - **tests/** – Enthält das Testprotokoll.
 
 Weitere wichtige Dateien:
