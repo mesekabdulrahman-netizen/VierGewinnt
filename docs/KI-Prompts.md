@@ -61,6 +61,20 @@ Mit der Eingabe 0 wird das Spiel gespeichert und man kehrt zum Menü zurück. De
 Prompt:
 Screenshots von GitHub Desktop mit 64 geänderten Dateien.
 
+### 9. Kommentare im Code
+Prompt:
+„Schreibe die Aufgabenbeschreibung in Stichsätzen als Kommentar oben in VierGewinnt.cpp und kommentiere jede Klasse, Methode und Funktion.“
+
+Ergebnis:
+Claude hat die Kommentare geschrieben, ich habe sie in mein Projekt übernommen.
+
+### 10. Handout erstellen
+Prompt:
+„Du weißt, was ich fertig habe und woran ich arbeite. Erstelle mir das komplette Handout.“
+
+Ergebnis:
+Claude hat das Handout geschrieben, ich habe es als PDF in docs abgelegt.
+
 Ergebnis:
 Die Datei wurde in .gitignore umbenannt und ergänzt.
 ## Eigene Verantwortung und Reflexion
